@@ -18,3 +18,18 @@ proj.win32/.vs/
 *.exe
 *.log
 cocos2d/
+
+# other platforms (Win32 only)
+proj.android/
+proj.ios_mac/
+proj.linux/
+
+# design doc (personal use)
+程序设计文档.docx
+
+# generated / duplicate resources
+proj.win32/game.aps
+proj.win32/build-cfg.json
+proj.win32/res/number/
+proj.win32/res/suits/
+proj.win32/res/card_general.png
